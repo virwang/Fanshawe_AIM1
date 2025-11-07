@@ -1,0 +1,46 @@
+[
+    {
+        "city": "Toronto",
+        "temp": 19.6,
+        "feels_like": 20.02,
+        "temp_min": 18.93,
+        "temp_max": 20.28,
+        "pressure": 1017,
+        "humidity": 92,
+        "sea_level": 1017,
+        "grnd_level": 1001
+    },
+    {
+        "city": "New York",
+        "temp": 25.71,
+        "feels_like": 26.22,
+        "temp_min": 23.86,
+        "temp_max": 26.98,
+        "pressure": 1017,
+        "humidity": 72,
+        "sea_level": 1017,
+        "grnd_level": 1016
+    },
+    {
+        "city": "Calgary",
+        "temp": 11.45,
+        "feels_like": 10.24,
+        "temp_min": 10.23,
+        "temp_max": 12.58,
+        "pressure": 1017,
+        "humidity": 61,
+        "sea_level": 1017,
+        "grnd_level": 891
+    },
+    {
+        "city": "Tokyo",
+        "temp": 21.69,
+        "feels_like": 21.79,
+        "temp_min": 20.37,
+        "temp_max": 22.02,
+        "pressure": 1022,
+        "humidity": 72,
+        "sea_level": 1022,
+        "grnd_level": 1021
+    }
+]

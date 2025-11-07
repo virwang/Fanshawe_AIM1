@@ -1,0 +1,13 @@
+{
+  "name": "hello-world1",
+  "version": "0.0.0",
+  "description": "HelloWorld1",
+  "main": "app.js",
+  "author": {
+    "name": ""
+  },
+  "eslintConfig": {},
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  }
+}

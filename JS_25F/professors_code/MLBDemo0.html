@@ -1,0 +1,31 @@
+<html>
+	<head>
+		<title>MLB simple demo</title>
+		<script>
+			const ISOK = 200;
+			var request = new XMLHttpRequest();
+			
+			function getJSONAsynch(url) {
+				request.onload = function() {
+					if (request.status === ISOK) {
+						document.getElementById("jsonDiv").innerHTML = request.responseText;
+						var jsObject = JSON.parse(request.responseText);
+					}
+				}
+				
+				request.open("GET", url, true);
+				request.send();
+			}
+			
+			function getDataAsynch() {
+				var url = "https://statsapi.mlb.com/api/v1/schedule/games/?sportId=1&startDate=2023-07-01&endDate=2023-07-31";
+				getJSONAsynch(url);
+			}
+		</script>
+	</head>
+	<body>
+		<input type="button" id="btnAsynch" value="Get JSON" onclick="getDataAsynch();" />
+		<br /><br />
+		<div id="jsonDiv"></div>
+	</body>
+</html>

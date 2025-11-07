@@ -1,0 +1,66 @@
+<html>
+	<head>
+		<title>HTML5 2D Images + Drawing</title>
+		<script language="JavaScript" type="text/JavaScript">
+			// create a global context object
+			let ctx; // context object
+			
+			// draw the canvas image from the html image control
+			function drawPic() {
+				let img = document.getElementById("pic");
+				ctx.drawImage(img, 0, 0, 256, 192);
+			}
+			
+			// draw filled in circle with transparency
+			function drawCircle() {
+				ctx.fillStyle = "rgba(0,0,255,0.25)";
+				// draw a full circle with starting angle as 0 (4th param)
+				// and the ending angle as 2 * PI (5th param)
+				ctx.arc(100, 100, 50, 0, 2 * Math.PI);
+				ctx.fill();
+			}
+			
+			// draw the rectangle with transparency
+			function drawRect() {
+				ctx.fillStyle = "rgba(255,0,0,0.50)";
+				ctx.fillRect(150, 150, 60, 30);
+			}
+			
+			// drawing the text
+			function drawText() {
+				ctx.font = "15pt Arial";
+				ctx.fillStyle = "black";
+				ctx.fillText("Hello World", 60, 20);
+			}
+			
+			// draw a circle with an outline but no fill
+			function drawCircOutline() {
+				ctx.strokeStyle = "blue";
+				ctx.beginPath();
+				// draw a full circle with starting angle as 0 (4th param)
+				// and the ending angle as 2 * PI (5th param)
+				ctx.arc(200, 100, 40, 0, 2 * Math.PI);
+				ctx.stroke();
+			}
+			
+			// onload event handler function
+			// function is called when the page is loaded
+			function startMeUp() {
+				let c = document.getElementById("myCanvas"); // reference to "myCanvas"
+				ctx = c.getContext("2d");
+			}
+		</script>
+	</head>
+	<body onload="startMeUp();">
+		<img id="pic" width="256" height="192" src="Penguins.jpg" alt="">
+		<br /><br />
+		<button id="btnDrawPic" onclick="drawPic();">Draw Pic</button>
+		<button id="btnDrawCircle" onclick="drawCircle();">Draw Circle</button>
+		<button id="btnDrawRect" onclick="drawRect();">Draw Rectangle</button>
+		<button id="btnDrawText" onclick="drawText();">Draw Text</button>
+		<button id="btnDrawCircleOutline" onclick="drawCircOutline();">Draw CircleOutline</button>
+		<br /><br />
+		<canvas id="myCanvas" width="256" height="192" style="border:1px solid #d3d3d3;">
+		</canvas>
+	</body>
+</html>

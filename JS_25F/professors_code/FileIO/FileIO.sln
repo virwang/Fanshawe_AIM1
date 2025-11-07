@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9092AA53-FB77-4645-B42D-1CCCA6BD08BD}") = "FileIO", "FileIO\FileIO.njsproj", "{489364A9-F771-44EE-BF92-A959A98D3FCE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{489364A9-F771-44EE-BF92-A959A98D3FCE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{489364A9-F771-44EE-BF92-A959A98D3FCE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{489364A9-F771-44EE-BF92-A959A98D3FCE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{489364A9-F771-44EE-BF92-A959A98D3FCE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6FEC573D-7B1F-42C2-BA00-85F840D73E0E}
+	EndGlobalSection
+EndGlobal

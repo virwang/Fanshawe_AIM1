@@ -1,0 +1,126 @@
+<!--
+    YunJiungWang_Lab01.html
+    ------------------------------------------
+    Fanshawe College 25F JavaScript Lab01
+
+    Description:
+    This HTML file provides a basic login form layout using Bootstrap/MDB classes.
+    Author: Yun Jiung Wang
+    Course: INFO6144 JavaScript Programming 25F
+    Lab: 01
+-->
+<html lang="en">
+
+<head>
+    <title>Fanshawe College 25F JavaScript Programming Lab01</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/mdb-ui-kit/6.4.0/mdb.min.css" rel="stylesheet" />
+</head>
+
+<body>
+    <div class="d-flex justify-content-start" style="padding: 20px;">
+        <!-- <form style="width: 400px;">
+
+            <legend>INFO6144 JavaScript Programming 25F Lab01</legend>
+
+            <div class="mb-3">
+                <label class="form-label">Full Name:</label>
+                <input type="text" class="form-control" id="fullname" placeholder="No Name">
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Address:</label>
+                <input type="text" class="form-control" id="address" placeholder="No Address">
+            </div>
+            <div class="mb-3">
+                <label class="form-label">City:</label>
+                <input type="text" class="form-control" id="city" placeholder="London">
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Province:</label>
+                <input type="text" class="form-control" id="province" placeholder="Ontario">
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Account Balance:</label>
+                <input type="number" class="form-control" id="acccount_balance" placeholder="0.0" step="0.1" min="0.0">
+            </div>
+            <div class="mb-3">
+                <input" type="submit" class="btn btn-primary" id="submit" onclick="chekBalance()">Calculate Amount
+                    Owing</input>
+            </div>
+        
+             <br>
+            <div class="mb-5" hidden>
+                <output id="msg">Thank-you for your payment</output>
+
+        </form> -->
+        <input type="button" class="btn btn-primary" id="submit" onclick="chekBalance()" value="Calculate Amount Owing">
+    </div>
+</body>
+<script language="JavaScript" type="text/javascript" src="YunJiung_Lab01_01.js">
+    // let name = prompt("Please enter your name:");
+    // let address = prompt("Please enter your address:");
+    // let city = prompt("Please enter your city:");
+    // let province = prompt("Please enter your province:");
+    // let account_balance = prompt("Please enter your account balance:");
+
+    // let formElementValue = {
+    //     "Full Name": setDefault(name, "No Name"),
+    //     "Address": setDefault(address, "No Address"),
+    //     "City": setDefault(city, "London"),
+    //     "Province": setDefault(province, "Ontario"),
+    //     "account_balance": parseFloat(setDefault(account_balance, "0.0")),
+    //     "owing": 0.0,
+    //     "showMsg": false
+    // };
+
+    // // Helper function: if input is empty, set to default value
+    // function setDefault(inputEl, defaultValue) {
+    //     if (!inputEl.value) {
+    //         inputEl.value = defaultValue;
+    //     }
+    //     return inputEl.value;
+    // }
+    // //Calculate total owing
+    // function calculateOwing() {
+    //     let owing = 0.0;
+    //     if (formElementValue.account_balance < 1000 && formElementValue.account_balance >= 0) {
+    //         owing = 1.02 * formElementValue.account_balance;
+    //     }
+
+    //     if (formElementValue.account_balance >= 1000) {
+    //         owing = 1.03 * formElementValue.account_balance;
+    //     }
+
+    //     if (formElementValue.account_balance == 0) {
+    //         formElementValue.showMsg = true;
+    //     }
+    //     return owing;
+    // }
+
+    // formElementValue.owing = calculateOwing();
+
+    // // Display results
+    // for (m in formElementValue) {
+    //     switch (m) {
+    //         case "owing":
+    //             document.write("Total Owing: $" + formElementValue[m] + "<br>");
+    //             break;
+    //         case "showMsg":
+    //             if (formElementValue[m] == true) {
+    //                 document.write("<br>Thank-you for your payment.<br>");
+    //             }
+    //             break
+    //         case "account_balance":
+    //             document.write("Account Balance: $" + formElementValue[m] + "<br>");
+    //             break;
+    //         default:
+    //             document.write(m + ": " + formElementValue[m] + "<br>");
+    //             break;
+
+    //     }
+    // }
+
+</script>
+
+</html>

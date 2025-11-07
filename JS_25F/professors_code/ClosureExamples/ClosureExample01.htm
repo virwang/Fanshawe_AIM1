@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Closure Example 1</title>
+    </head>
+    <body>
+        <script type="text/javascript">
+            function createFunctions(){
+                var result = [];
+                
+                for (var i = 0; i < 10; i++){
+                    result[i] = function(){
+                        return i;
+                    };
+                }
+                
+                return result;
+            }
+            
+            var funcs = createFunctions();
+            
+            for (var j = 0; j < funcs.length; j++){
+                document.write(funcs[j]() + "<br />");
+            }
+        </script>
+     
+    </body>
+</html>

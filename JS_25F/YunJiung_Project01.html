@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fanshawe College 25F INFO-6144-(01) Project 01</title>
+
+  <!-- REQUIRED SCRIPTS -->
+  <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/admin-lte@3.2/dist/js/adminlte.min.js"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/admin-lte@3.2/dist/css/adminlte.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+  <style>
+    body {
+      background-color: #f4f6f9;
+      padding: 20px;
+    }
+
+    .dashboard-wrapper {
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .card {
+      margin-bottom: 1.5rem;
+    }
+
+    .form-control:focus {
+      border-color: #007bff;
+      box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+    }
+  </style>
+
+</head>
+
+<body>
+  <div class="dashboard-wrapper">
+    <!-- card -->
+    <div class="card card-primary">
+      <div class="card-header">
+        <h3 class="card-title"><i class="fas fa-baseball-ball me-2"></i> MLB Search Filter</h3>
+      </div>
+      <div class="card-body">
+        <form id="mlbForm">
+          <div class="row">
+            <div class="col-sm-4">
+              <div class="form-group">
+                <label for="syear">Year</label>
+                <select class="form-control" id="syear">
+                </select>
+              </div>
+            </div>
+            <div class="col-sm-4">
+              <div class="form-group">
+                <label for="smonth">Month</label>
+                <select class="form-control" id="smonth">
+                </select>
+              </div>
+            </div>
+            <div class="col-sm-4">
+              <div class="form-group">
+                <label for="sdate">Day</label>
+                <select class="form-control" id="sday">
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="row mt-6">
+            <div class="col-sm-12 text-end">
+              <button type="button" id="btnFetch" class="btn btn-primary" onclick="searchMLB()">
+                <i class="fas fa-search me-1"></i> Retrieve MLB Data for this Date
+              </button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Result -->
+    <div class="card card-outline card-secondary" hidden id="game_result">
+      <div class="card-header">
+        <h3 class="card-title" onclick="searchMLB()"><i class="fas fa-table me-2"></i> Search Result</h3>
+      </div>
+      <div class="card-body">
+        <div class="table-responsive">
+          <form id="mlbForm">
+            <div class="row">
+              <div class="col-sm-4" hidden>
+                <div class="form-group">
+                  <label for="htmn">Game PK</label>
+                  <input type="text" class="form-control" id="gamepk" readonly>
+                  </input>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="form-group">
+                  <label for="htmn">Home Team Name</label>
+                  <input type="text" class="form-control" id="htmn" readonly>
+                  </input>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="form-group">
+                  <label for="atn">Away Team Name</label>
+                  <input type="text" class="form-control" id="atmn" readonly>
+                  </input>
+                </div>
+              </div>
+
+              <div class="col-sm-6">
+                <div class="form-group">
+                  <input type="button" class="btn btn-success" id="next" value="Next Game for this Date"
+                    onclick="nextGame()" />
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="form-group">
+                  <input type="button" class="btn btn-warning" id="pre" value="Previous Game for this Date"
+                    onclick="preGame()" />
+                </div>
+              </div>
+            </div>
+          </form>
+          <form>
+            <div class="row">
+              <div class="col-sm-12">
+                <div class="form-group">
+                  <label for="highlight">Highlight Playbacks</label>
+                  <input type="text" class="form-control" id="highlight" readonly>
+                  </input>
+                </div>
+              </div>
+              <div hidden>
+                <div class="form-group">
+                  <label for="headline_id">Headline ID</label>
+                  <input type="text" class="form-control" id="headline_id" readonly>
+                  </input>
+                </div>
+              </div>
+              <div class="col-sm-4">
+                <div class="form-group">
+                  <input type="button" class="btn btn-success" id="next_highlight" value="Next Highlight Playback"
+                    onclick="nextHighlight()" />
+                </div>
+              </div>
+              <div class="col-sm-4">
+                <div class="form-group">
+                  <input type="button" class="btn btn-warning" id="pre_highlight" value="Previous Highlight Playback"
+                    onclick="preHighlight()" />
+                </div>
+              </div>
+              <div class="form-group">
+                <div class="col-sm-4">
+                  <input type="button" class="btn btn-info" id="playback" value="Run Playback for this Game"
+                    onclick="runPlayback()" />
+                </div>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- AdminLTE / Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/admin-lte@3.2/dist/js/adminlte.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+<script language="JavaScript" type="text/javascript" src="YunJiung_Project01.js"></script>
+
+</html>

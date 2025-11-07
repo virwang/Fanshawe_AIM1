@@ -1,0 +1,29 @@
+.root {
+    -fx-background-color:cyan;
+    -fx-padding: 0 15 0 15;
+    -fx-hgap: 30;
+    -fx-vgap: 30;
+}
+
+/* labels */
+.label
+{
+    -fx-font-family: "Arial";
+     -fx-font-size: 14px;
+    -fx-text-fill: darkgreen;
+}
+
+/* TextFields */
+.text-field {
+    -fx-font-family: "Arial";
+    -fx-font-size: 14px;
+}
+
+/* Buttons */
+.button {
+    -fx-font-family: "Arial";
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-color: darkgreen;
+    -fx-text-fill: white;
+}

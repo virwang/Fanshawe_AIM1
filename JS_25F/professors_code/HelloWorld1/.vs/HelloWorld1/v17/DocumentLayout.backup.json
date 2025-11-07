@@ -1,0 +1,62 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\node_code\\HelloWorld1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2E89227B-9F65-4220-9F5B-A9CB6326901B}|HelloWorld1\\HelloWorld1.njsproj|C:\\node_code\\HelloWorld1\\HelloWorld1\\app.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{2E89227B-9F65-4220-9F5B-A9CB6326901B}|HelloWorld1\\HelloWorld1.njsproj|solutionrelative:HelloWorld1\\app.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E89227B-9F65-4220-9F5B-A9CB6326901B}|HelloWorld1\\HelloWorld1.njsproj|C:\\node_code\\HelloWorld1\\HelloWorld1\\friend.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{2E89227B-9F65-4220-9F5B-A9CB6326901B}|HelloWorld1\\HelloWorld1.njsproj|solutionrelative:HelloWorld1\\friend.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "friend.js",
+              "DocumentMoniker": "C:\\node_code\\HelloWorld1\\HelloWorld1\\friend.js",
+              "RelativeDocumentMoniker": "HelloWorld1\\friend.js",
+              "ToolTip": "C:\\node_code\\HelloWorld1\\HelloWorld1\\friend.js",
+              "RelativeToolTip": "HelloWorld1\\friend.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2024-11-01T19:00:30.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "app.js",
+              "DocumentMoniker": "C:\\node_code\\HelloWorld1\\HelloWorld1\\app.js",
+              "RelativeDocumentMoniker": "HelloWorld1\\app.js",
+              "ToolTip": "C:\\node_code\\HelloWorld1\\HelloWorld1\\app.js",
+              "RelativeToolTip": "HelloWorld1\\app.js",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2024-11-01T19:00:06.254Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

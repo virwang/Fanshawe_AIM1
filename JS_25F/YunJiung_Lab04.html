@@ -1,0 +1,65 @@
+<html>
+
+<head>
+	<title>Lab 4</title>
+	<script language="JavaScript" type="text/JavaScript">
+
+		let timers = [];
+		
+		let log = (function (outputFunc) {
+			let counter = 0;
+			let callerLog = [];
+			let dateTime = [];
+			
+			// return inner anonymous function
+			return function(caller) {
+
+	// a. Increment the counter
+    counter++;
+    
+    // b. Push caller name to callerLog array
+    callerLog.push(caller);
+    
+    // c. Push current date/time to dateTime array
+    dateTime.push(new Date());
+
+	 // d. Create output string using last entries
+    let output = counter + " - " + 
+                 callerLog[callerLog.length - 1] + " - " + 
+                 dateTime[dateTime.length - 1];
+    
+    // e. Output using the designated output function (outputFunc, not printFunc)
+    outputFunc(output);
+    
+    // f. When counter exceeds 10, clear all timers, and print ending messages
+    if (counter >= 11) {
+        for (let i = 0; i < timers.length; i++) {
+            clearInterval(timers[i]);
+        }
+
+		outputFunc("<br>Logging Stoped<br>")
+    }
+			}
+			
+		})(printFunc); //IIFE
+		
+		function printFunc(output) {
+			document.write(output + "<br>");
+		}
+		
+		function startMeUp() {
+			// add each of the timer references to the timers array
+			// as part of invoking the log function following each interval
+			timers.push(setInterval("log('Timer1')", 1000));
+			timers.push(setInterval("log('Timer2')", 1200));
+			timers.push(setInterval("log('Timer3')", 1700));
+
+		}
+		</script>
+</head>
+
+<body onload="startMeUp();">
+
+</body>
+
+</html>
