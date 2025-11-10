@@ -80,6 +80,9 @@ venv.bak/
 !.vscode/extensions.json
 !.vscode/*.code-snippets
 /.vs
+.vscode/                
+.history/               
+*.code-workspace   
 
 # Eclipse
 /.project
@@ -108,8 +111,28 @@ venv.bak/
 # ===========================
 .DS_Store
 Thumbs.db
+ehthumbs.db
+Icon?
+Desktop.ini
+*.swp   
 
 # ===========================
 # Logs
 # ===========================
 *.log
+
+# =========================
+# Node.js
+# =========================
+node_modules/            
+npm-debug.log*           
+yarn-debug.log*          
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json        
+.npmrc
+.env                     
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
